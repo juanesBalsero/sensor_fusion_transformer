@@ -28,7 +28,7 @@ Implementación modular en PyTorch de una arquitectura de fusión multimodal bas
 
 1. **Clonar el repositorio y crear el entorno virtual:**
    ```bash
-   git clone <URL_DE_ESTE_REPOSITORIO>
+   git clone https://github.com/juanesBalsero/sensor_fusion_transformer.git
    cd sensor_fusion_transformer
    python3 -m venv .venv
    source .venv/bin/activate   # En Windows: .venv\Scripts\activate
