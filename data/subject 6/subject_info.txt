@@ -1,0 +1,7 @@
+id:6
+age:22
+height:175
+weight:70
+arm_length:0.31
+hand_length:0.05
+sex:1

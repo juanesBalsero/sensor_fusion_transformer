@@ -1,0 +1,7 @@
+id:7
+age:18
+height:159
+weight:52
+arm_length:0.29
+hand_length:0.03
+sex:0

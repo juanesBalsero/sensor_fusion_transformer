@@ -1,0 +1,51 @@
+# config/input_config.yaml
+
+data:
+  fs_target: 1000                    # frecuencia global
+  splits:
+    train:
+      default_file_path: "data/subject 1/1_pronsup_train_0.txt"
+    test:
+      default_file_path: "data/subject 1/1_pronsup_test_0.txt"
+  default_delimiter: null
+  default_expected_columns: 5
+
+modalities:
+  semg:
+    # Hereda default_file_path si no se define file_path aquí
+    fs_orig: 1024                    # Frecuencia propia de este canal
+    columns: [2, 3]                  # [BB filtrado, TB filtrado]
+    names: ["BB_filt", "TB_filt"]
+    resample_method: "poly"
+    normalization:
+      method: "minmax_sym"
+
+  angle:
+    fs_orig: 1024                    
+    columns: [4]                     # [Ángulo en grados]
+    names: ["elbow_angle_deg"]
+    unit: "deg"
+    resample_method: "spline"
+    normalization:
+      method: "divide_constant"
+      constant: 180.0
+
+splitting:
+  val_ratio: 0.1
+
+windowing:
+  length: 32
+  stride: 16
+
+dataloader:
+  batch_size: 32
+  shuffle_train: true
+  drop_last: false
+  num_workers: 0
+
+input_layer:
+  modality_order: ["semg", "angle"]
+  d_model: 64
+  dropout: 0.2
+  scale_embedding: false
+  max_len: 512

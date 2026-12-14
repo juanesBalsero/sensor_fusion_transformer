@@ -1,0 +1,7 @@
+id:3
+age:25
+height:163
+weight:54
+arm_length:0.29
+hand_length:0.04
+sex:1

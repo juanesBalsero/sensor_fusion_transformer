@@ -1,0 +1,7 @@
+id:8
+age:22
+height:150
+weight:50
+arm_length:0.27
+hand_length:0.03
+sex:0
